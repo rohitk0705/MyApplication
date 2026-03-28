@@ -60,6 +60,18 @@ From project root:
 
   .\gradlew.bat :app:bundleRelease
 
+## GitHub Actions CI
+
+This repository includes a CI workflow at `.github/workflows/android-ci.yml`.
+
+On every push to `main`/`master` and every pull request, it will:
+
+- Build debug APK
+- Run unit tests
+- Upload build artifacts (`app-debug-apk` and `test-reports`)
+
+You can download artifacts from the workflow run page in the GitHub Actions tab.
+
 ## Backend Notes
 
 This app calls a Google Apps Script endpoint configured in MainActivity.kt (BASE_URL).
