@@ -72,6 +72,29 @@ On every push to `main`/`master` and every pull request, it will:
 
 You can download artifacts from the workflow run page in the GitHub Actions tab.
 
+## Direct APK Download (GitHub)
+
+To let anyone download your app easily from GitHub, this repo includes
+`.github/workflows/publish-apk.yml`.
+
+It publishes `EventsApp.apk` to GitHub Releases.
+
+### One-time setup
+
+1. Push this repository to GitHub.
+2. Open `Actions` tab.
+3. Run workflow: `Publish APK` (click `Run workflow`).
+
+### Share this direct link
+
+- Latest release page:
+  `https://github.com/rohitk0705/MyApplication/releases/latest`
+
+- Direct APK download link:
+  `https://github.com/rohitk0705/MyApplication/releases/latest/download/EventsApp.apk`
+
+Now anyone can open the direct APK link and download the app.
+
 ## Backend Notes
 
 This app calls a Google Apps Script endpoint configured in MainActivity.kt (BASE_URL).
